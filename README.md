@@ -8,5 +8,5 @@ Knowledge graph of the reading list: https://sandstrompl.github.io/BTP/
 - `knowledge-graph/knowledge-graph.json` — merged graph data (papers, concepts, links, citations)
 - `knowledge-graph/per-paper/` — detailed notes extracted from each paper
 - `papers/` — the papers, in the four folders they were shared in
-- `UnLearning/` — implementation work, kept in a separate private repo and included here as a git submodule (clone with `git clone --recurse-submodules`; needs access to the private repo)
+- `UnLearning/` — implementation work, kept in a separate private repo and included here as a git submodule (clone with `git clone --recurse-submodules`; needs access to the private repo). Team members taking over: start with `UnLearning/HANDOVER.md`
 - `.github/workflows/pages.yml` — builds and deploys the GitHub Pages site on every push to `main`, without fetching the private submodule
